@@ -10,7 +10,7 @@ Autocomplete API- iterate from 1-10
 
 ## Brick data
 
-ALL bricks
+ALL bricks (1425 bricks)
 
 `http://customization.lego.com/en-US/pab/service/getBricks.aspx?sid=0.9615099059883505&st=5&sv=allbricks&pn=0&ps=500&cat=US`
 
